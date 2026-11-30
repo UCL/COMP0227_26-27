@@ -17,6 +17,19 @@ pixi run build          # always, on every platform (native Windows too, since c
 installed before (models, data) is lost. **Do not skip it:** without it the C++ modules of your old
 version keep running with the new code (since comp0227-2026-lab02 pySLAM warns about it).
 
+## Lab 07 (1 December 2026): pySLAM unchanged
+
+**Updating**
+- `git pull` brings the new tools; `git submodule update --init --depth 1 pyslam replica` and `pixi run build`
+  have nothing new to do: pySLAM stays at `comp0227-2026-lab06`.
+
+**Lab 07: open-vocabulary maps of rooms**
+- New in `sim/`: `add_objects.py`, `make_boxes.py`, `clip_query.py`, `semantic_map.py` and `vggt_poses.py`.
+  See [sim/README.md](./sim/README.md).
+- Your file for Activity 4 is `Labs/Lab_07_-_Open-Vocabulary_Maps/fusion.py`.
+- `export.py`: `objects.json` also lists the object ids seen in the frames that have no annotation.
+- CLIP's weights (0.35 GB) download the first time you use it, into `~/.cache/clip`.
+
 ## comp0227-2026-lab06 (24 November 2026)
 
 **Updating**
