@@ -186,7 +186,8 @@ def from_arguments(args, renderer) -> "Exporter | None":
     objects = None
     if args.objects:
         if not hasattr(renderer, "render_objects"):
-            raise SystemExit("--objects needs a renderer with object ids (Replica-Dataset PR #14)")
+            raise SystemExit("--objects needs a renderer with object ids (Replica-Dataset PR #14): "
+                             "run git submodule update in this repository")
         objects = renderer.objects()
     return Exporter(args.export, args.dt, camera=renderer.camera, every=args.every, objects=objects,
                     save_map=args.save_map)
@@ -331,9 +332,12 @@ class Exporter:
                         "frames_seen": self.object_frames.get(int(oid), 0),
                         "pixels_seen": self.object_pixels.get(int(oid), 0)})
         note = ("Boxes in the true world: corner = center + rotation @ (signs * sizes / 2). Ids are those of "
-                "results/object*.png minus 1; faces of the mesh with no annotation have id 0, which is not listed. "
-                "frames_seen / pixels_seen count the saved frames only.")
-        (self.out / "objects.json").write_text(json.dumps({"note": note, "objects": out}, indent=1))
+                "results/object*.png minus 1. Some faces of the mesh carry ids with no entry in "
+                "info_semantic.json (in room_0: 0 and 76); those seen are in unlisted_ids_seen, with their "
+                "pixel counts. frames_seen / pixels_seen count the saved frames only.")
+        unlisted = {str(i): n for i, n in sorted(self.object_pixels.items()) if i not in self.objects}
+        (self.out / "objects.json").write_text(json.dumps(
+            {"note": note, "unlisted_ids_seen": unlisted, "objects": out}, indent=1))
 
     def _index(self, timestamp: float) -> int:
         return int(round(timestamp / self.dt))

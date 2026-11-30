@@ -1,8 +1,8 @@
 # The robot simulator
 
 A simulated robot drives round a Replica room. The Replica renderer (`../replica/wgpu-renderer`) draws what
-its camera sees, pySLAM tracks it, and a controller decides where to go next. Lab 06 introduces it; the
-coursework builds on it.
+its camera sees, pySLAM tracks it, and a controller decides where to go next. Lab 06 introduces it; Lab 07 and
+Assessment 3 build on it.
 
 Run everything from the `pyslam` folder, as for the labs (`pixi run python ../sim/...`). The scripts need
 the room in `../data/replica/room_0` (see the Lab 06 sheet for the download).
@@ -19,5 +19,10 @@ the room in `../data/replica/room_0` (see the Lab 06 sheet for the download).
 | `tsdf.py` | a TSDF mesh from a saved run, with the true or pySLAM's poses |
 | `splat.py` | a Gaussian splat from a saved run (NVIDIA GPU, `-e full`) |
 | `view_splat.py` | look round a splat in a web browser |
+| `add_objects.py` | adds the true object of every pixel (`results/object*.png`) and the room's objects (`objects.json`) to a saved run (Lab 07) |
+| `make_boxes.py` | a labelled set of true boxes from a saved run, for scoring a detector (Lab 07) |
+| `clip_query.py` | finds a phrase in the room with CLIP's patch features, depth and pose (Lab 07) |
+| `semantic_map.py` | labels the room's 10 cm cells with CLIP, fusing the views with your rules (Lab 07) |
+| `vggt_poses.py` | VGGT's cameras for a run's frames, aligned to the true path and scored (Lab 07; NVIDIA GPU, `-e full`) |
 
 `../configs/` holds the room's camera settings, the start pose and the Lab 06 route.
