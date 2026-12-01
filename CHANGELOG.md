@@ -17,6 +17,18 @@ pixi run build          # always, on every platform (native Windows too, since c
 installed before (models, data) is lost. **Do not skip it:** without it the C++ modules of your old
 version keep running with the new code (since comp0227-2026-lab02 pySLAM warns about it).
 
+## Renderer fix for WSL2 (1 December 2026): pySLAM unchanged
+
+**Updating**
+- `git pull`, then `git submodule update --init --depth 1 pyslam replica`: `replica` moves to the fixed
+  renderer. `pixi run build` has nothing new to do: pySLAM stays at `comp0227-2026-lab06`.
+
+**What changed**
+- The simulator's renderer now works on WSL2, whose OpenGL is only version 4.1 (issue #5); on other
+  machines it renders the same images as before, slightly faster.
+- The Replica viewer (`replica/wgpu-renderer/viewer.py`) runs in pySLAM's environment on Wayland
+  without crashing.
+
 ## Lab 07 (1 December 2026): pySLAM unchanged
 
 **Updating**
