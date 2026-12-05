@@ -65,7 +65,7 @@ def main() -> None:
                          "(Parameters.kLocalMappingSimulateBusyTimeInSingleThread = False): repeatable, "
                          "but far more keyframes")
     ap.add_argument("--dump", help="save per-frame poses, states and map sizes to this .npz, "
-                                   "to find where two runs first differ")
+                                   "to find where two runs first differ (see compare_runs.py)")
     ap.add_argument("--atlas", choices=["rgba16float", "rgb9e5"], default="rgba16float")
     export.add_arguments(ap)
     args = ap.parse_args()

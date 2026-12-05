@@ -24,5 +24,13 @@ the room in `../data/replica/room_0` (see the Lab 06 sheet for the download).
 | `clip_query.py` | finds a phrase in the room with CLIP's patch features, depth and pose (Lab 07) |
 | `semantic_map.py` | labels the room's 10 cm cells with CLIP, fusing the views with your rules (Lab 07) |
 | `vggt_poses.py` | VGGT's cameras for a run's frames, aligned to the true path and scored (Lab 07; NVIDIA GPU, `-e full`) |
+| `make_route.py` | a route (a script of moves) through a room's free floor, for `--controller script` (Assessment 3) |
+| `check_lift.py` | draws your `lift_detections()` points over a frame, to check them (Assessment 3) |
+| `inventory.py` | the room's inventory from a saved run: detections lifted, associated and boxed by your functions (Assessment 3) |
+| `score_inventory.py` | scores an inventory against the room's annotated objects (Assessment 3) |
+| `scene_graph.py` | the scene graph: your "on", "next to" and "blocks" edges, what cannot be carried out, and the removal order, scored against the room's true graph (Assessment 3) |
+| `make_floor_plan.py` | a run's empty floor plan, `floor_plan.png` and `floor_plan.json` (Assessment 3; the provided runs have one) |
+| `assessment.py` | finds your functions (`Assessments/Assessment_03/queryable_map.py`, or `--code FILE`) |
+| `compare_runs.py` | where two `lockstep_demo.py --dump` runs first differ |
 
-`../configs/` holds the room's camera settings, the start pose and the Lab 06 route.
+`../configs/` holds the room's camera settings, the start poses, the Lab 06 route, the Assessment 3 routes and the true graphs of the Assessment 3 rooms (`true_graph_<room>.json`, used when a run's own `true_graph.json` is older).
