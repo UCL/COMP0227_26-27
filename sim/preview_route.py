@@ -38,6 +38,7 @@ def main() -> None:
     ap.add_argument("--start", default=str(ROOT / "configs" / "start_room0.txt"),
                     help="file of camera-to-world poses; the robot starts at the first, levelled")
     ap.add_argument("--height", type=float, default=1.2, help="camera height above the floor, m")
+    ap.add_argument("--radius", type=float, default=0.35, help="the robot's size (explore_demo.py --radius)")
     ap.add_argument("--dt", type=float, default=1 / 25)
     ap.add_argument("--out", help="save the picture here instead of showing it")
     args = ap.parse_args()
@@ -49,6 +50,7 @@ def main() -> None:
     from replica_wgpu.scene import read_ply
 
     robot = Robot.from_camera_pose(np.loadtxt(args.start).reshape(-1, 4, 4)[0])
+    robot.clearance = args.radius
     floor = float(np.percentile(read_ply(str(Path(args.scene) / "mesh.ply"))[0][:, 2], 1))
     robot.camera_height = floor + args.height
     fm = FloorMap.from_mesh(args.scene, robot.camera_height, robot.clearance)

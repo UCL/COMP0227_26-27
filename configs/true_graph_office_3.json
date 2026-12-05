@@ -1,0 +1,854 @@
+{
+ "edges": [
+  {
+   "subject": 1,
+   "relation": "on",
+   "object": 26
+  },
+  {
+   "subject": 2,
+   "relation": "on",
+   "object": 30
+  },
+  {
+   "subject": 3,
+   "relation": "on",
+   "object": 72
+  },
+  {
+   "subject": 4,
+   "relation": "on",
+   "object": 51
+  },
+  {
+   "subject": 5,
+   "relation": "on",
+   "object": 72
+  },
+  {
+   "subject": 6,
+   "relation": "on",
+   "object": 72
+  },
+  {
+   "subject": 7,
+   "relation": "on",
+   "object": 72
+  },
+  {
+   "subject": 20,
+   "relation": "on",
+   "object": 76
+  },
+  {
+   "subject": 22,
+   "relation": "on",
+   "object": 14
+  },
+  {
+   "subject": 23,
+   "relation": "on",
+   "object": 98
+  },
+  {
+   "subject": 26,
+   "relation": "on",
+   "object": 14
+  },
+  {
+   "subject": 30,
+   "relation": "on",
+   "object": 51
+  },
+  {
+   "subject": 31,
+   "relation": "on",
+   "object": 72
+  },
+  {
+   "subject": 37,
+   "relation": "on",
+   "object": 9
+  },
+  {
+   "subject": 40,
+   "relation": "on",
+   "object": 51
+  },
+  {
+   "subject": 41,
+   "relation": "on",
+   "object": 51
+  },
+  {
+   "subject": 44,
+   "relation": "on",
+   "object": 51
+  },
+  {
+   "subject": 47,
+   "relation": "on",
+   "object": 51
+  },
+  {
+   "subject": 54,
+   "relation": "on",
+   "object": 14
+  },
+  {
+   "subject": 57,
+   "relation": "on",
+   "object": 51
+  },
+  {
+   "subject": 61,
+   "relation": "on",
+   "object": 14
+  },
+  {
+   "subject": 64,
+   "relation": "on",
+   "object": 11
+  },
+  {
+   "subject": 67,
+   "relation": "on",
+   "object": 51
+  },
+  {
+   "subject": 68,
+   "relation": "on",
+   "object": 51
+  },
+  {
+   "subject": 70,
+   "relation": "on",
+   "object": 12
+  },
+  {
+   "subject": 73,
+   "relation": "on",
+   "object": 51
+  },
+  {
+   "subject": 77,
+   "relation": "on",
+   "object": 51
+  },
+  {
+   "subject": 80,
+   "relation": "on",
+   "object": 51
+  },
+  {
+   "subject": 83,
+   "relation": "on",
+   "object": 14
+  },
+  {
+   "subject": 91,
+   "relation": "on",
+   "object": 72
+  },
+  {
+   "subject": 92,
+   "relation": "on",
+   "object": 72
+  },
+  {
+   "subject": 94,
+   "relation": "on",
+   "object": 72
+  },
+  {
+   "subject": 104,
+   "relation": "on",
+   "object": 72
+  },
+  {
+   "subject": 1,
+   "relation": "next to",
+   "object": 14
+  },
+  {
+   "subject": 2,
+   "relation": "next to",
+   "object": 9
+  },
+  {
+   "subject": 2,
+   "relation": "next to",
+   "object": 23
+  },
+  {
+   "subject": 2,
+   "relation": "next to",
+   "object": 76
+  },
+  {
+   "subject": 2,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 3,
+   "relation": "next to",
+   "object": 4
+  },
+  {
+   "subject": 3,
+   "relation": "next to",
+   "object": 5
+  },
+  {
+   "subject": 3,
+   "relation": "next to",
+   "object": 6
+  },
+  {
+   "subject": 3,
+   "relation": "next to",
+   "object": 7
+  },
+  {
+   "subject": 3,
+   "relation": "next to",
+   "object": 31
+  },
+  {
+   "subject": 3,
+   "relation": "next to",
+   "object": 51
+  },
+  {
+   "subject": 3,
+   "relation": "next to",
+   "object": 91
+  },
+  {
+   "subject": 3,
+   "relation": "next to",
+   "object": 92
+  },
+  {
+   "subject": 3,
+   "relation": "next to",
+   "object": 94
+  },
+  {
+   "subject": 3,
+   "relation": "next to",
+   "object": 104
+  },
+  {
+   "subject": 4,
+   "relation": "next to",
+   "object": 5
+  },
+  {
+   "subject": 4,
+   "relation": "next to",
+   "object": 6
+  },
+  {
+   "subject": 4,
+   "relation": "next to",
+   "object": 7
+  },
+  {
+   "subject": 4,
+   "relation": "next to",
+   "object": 23
+  },
+  {
+   "subject": 4,
+   "relation": "next to",
+   "object": 31
+  },
+  {
+   "subject": 4,
+   "relation": "next to",
+   "object": 72
+  },
+  {
+   "subject": 4,
+   "relation": "next to",
+   "object": 92
+  },
+  {
+   "subject": 4,
+   "relation": "next to",
+   "object": 94
+  },
+  {
+   "subject": 4,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 4,
+   "relation": "next to",
+   "object": 104
+  },
+  {
+   "subject": 5,
+   "relation": "next to",
+   "object": 6
+  },
+  {
+   "subject": 5,
+   "relation": "next to",
+   "object": 7
+  },
+  {
+   "subject": 5,
+   "relation": "next to",
+   "object": 23
+  },
+  {
+   "subject": 5,
+   "relation": "next to",
+   "object": 31
+  },
+  {
+   "subject": 5,
+   "relation": "next to",
+   "object": 92
+  },
+  {
+   "subject": 5,
+   "relation": "next to",
+   "object": 94
+  },
+  {
+   "subject": 5,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 5,
+   "relation": "next to",
+   "object": 104
+  },
+  {
+   "subject": 6,
+   "relation": "next to",
+   "object": 7
+  },
+  {
+   "subject": 6,
+   "relation": "next to",
+   "object": 23
+  },
+  {
+   "subject": 6,
+   "relation": "next to",
+   "object": 31
+  },
+  {
+   "subject": 6,
+   "relation": "next to",
+   "object": 51
+  },
+  {
+   "subject": 6,
+   "relation": "next to",
+   "object": 92
+  },
+  {
+   "subject": 6,
+   "relation": "next to",
+   "object": 94
+  },
+  {
+   "subject": 6,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 6,
+   "relation": "next to",
+   "object": 104
+  },
+  {
+   "subject": 7,
+   "relation": "next to",
+   "object": 23
+  },
+  {
+   "subject": 7,
+   "relation": "next to",
+   "object": 31
+  },
+  {
+   "subject": 7,
+   "relation": "next to",
+   "object": 92
+  },
+  {
+   "subject": 7,
+   "relation": "next to",
+   "object": 94
+  },
+  {
+   "subject": 7,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 7,
+   "relation": "next to",
+   "object": 104
+  },
+  {
+   "subject": 8,
+   "relation": "next to",
+   "object": 55
+  },
+  {
+   "subject": 9,
+   "relation": "next to",
+   "object": 10
+  },
+  {
+   "subject": 9,
+   "relation": "next to",
+   "object": 20
+  },
+  {
+   "subject": 9,
+   "relation": "next to",
+   "object": 23
+  },
+  {
+   "subject": 9,
+   "relation": "next to",
+   "object": 30
+  },
+  {
+   "subject": 9,
+   "relation": "next to",
+   "object": 51
+  },
+  {
+   "subject": 9,
+   "relation": "next to",
+   "object": 76
+  },
+  {
+   "subject": 9,
+   "relation": "next to",
+   "object": 80
+  },
+  {
+   "subject": 10,
+   "relation": "next to",
+   "object": 27
+  },
+  {
+   "subject": 10,
+   "relation": "next to",
+   "object": 51
+  },
+  {
+   "subject": 10,
+   "relation": "next to",
+   "object": 57
+  },
+  {
+   "subject": 12,
+   "relation": "next to",
+   "object": 66
+  },
+  {
+   "subject": 12,
+   "relation": "next to",
+   "object": 75
+  },
+  {
+   "subject": 12,
+   "relation": "next to",
+   "object": 88
+  },
+  {
+   "subject": 12,
+   "relation": "next to",
+   "object": 89
+  },
+  {
+   "subject": 12,
+   "relation": "next to",
+   "object": 107
+  },
+  {
+   "subject": 14,
+   "relation": "next to",
+   "object": 15
+  },
+  {
+   "subject": 14,
+   "relation": "next to",
+   "object": 25
+  },
+  {
+   "subject": 14,
+   "relation": "next to",
+   "object": 45
+  },
+  {
+   "subject": 14,
+   "relation": "next to",
+   "object": 48
+  },
+  {
+   "subject": 15,
+   "relation": "next to",
+   "object": 26
+  },
+  {
+   "subject": 16,
+   "relation": "next to",
+   "object": 44
+  },
+  {
+   "subject": 16,
+   "relation": "next to",
+   "object": 47
+  },
+  {
+   "subject": 16,
+   "relation": "next to",
+   "object": 51
+  },
+  {
+   "subject": 16,
+   "relation": "next to",
+   "object": 73
+  },
+  {
+   "subject": 16,
+   "relation": "next to",
+   "object": 76
+  },
+  {
+   "subject": 16,
+   "relation": "next to",
+   "object": 100
+  },
+  {
+   "subject": 18,
+   "relation": "next to",
+   "object": 21
+  },
+  {
+   "subject": 20,
+   "relation": "next to",
+   "object": 37
+  },
+  {
+   "subject": 20,
+   "relation": "next to",
+   "object": 51
+  },
+  {
+   "subject": 23,
+   "relation": "next to",
+   "object": 30
+  },
+  {
+   "subject": 23,
+   "relation": "next to",
+   "object": 51
+  },
+  {
+   "subject": 23,
+   "relation": "next to",
+   "object": 72
+  },
+  {
+   "subject": 23,
+   "relation": "next to",
+   "object": 92
+  },
+  {
+   "subject": 23,
+   "relation": "next to",
+   "object": 94
+  },
+  {
+   "subject": 27,
+   "relation": "next to",
+   "object": 51
+  },
+  {
+   "subject": 27,
+   "relation": "next to",
+   "object": 57
+  },
+  {
+   "subject": 27,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 30,
+   "relation": "next to",
+   "object": 76
+  },
+  {
+   "subject": 30,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 31,
+   "relation": "next to",
+   "object": 51
+  },
+  {
+   "subject": 31,
+   "relation": "next to",
+   "object": 76
+  },
+  {
+   "subject": 31,
+   "relation": "next to",
+   "object": 91
+  },
+  {
+   "subject": 31,
+   "relation": "next to",
+   "object": 92
+  },
+  {
+   "subject": 31,
+   "relation": "next to",
+   "object": 94
+  },
+  {
+   "subject": 31,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 31,
+   "relation": "next to",
+   "object": 104
+  },
+  {
+   "subject": 37,
+   "relation": "next to",
+   "object": 51
+  },
+  {
+   "subject": 37,
+   "relation": "next to",
+   "object": 76
+  },
+  {
+   "subject": 40,
+   "relation": "next to",
+   "object": 72
+  },
+  {
+   "subject": 40,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 41,
+   "relation": "next to",
+   "object": 72
+  },
+  {
+   "subject": 44,
+   "relation": "next to",
+   "object": 73
+  },
+  {
+   "subject": 51,
+   "relation": "next to",
+   "object": 72
+  },
+  {
+   "subject": 51,
+   "relation": "next to",
+   "object": 76
+  },
+  {
+   "subject": 51,
+   "relation": "next to",
+   "object": 91
+  },
+  {
+   "subject": 51,
+   "relation": "next to",
+   "object": 92
+  },
+  {
+   "subject": 51,
+   "relation": "next to",
+   "object": 94
+  },
+  {
+   "subject": 51,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 51,
+   "relation": "next to",
+   "object": 100
+  },
+  {
+   "subject": 54,
+   "relation": "next to",
+   "object": 83
+  },
+  {
+   "subject": 66,
+   "relation": "next to",
+   "object": 75
+  },
+  {
+   "subject": 66,
+   "relation": "next to",
+   "object": 107
+  },
+  {
+   "subject": 67,
+   "relation": "next to",
+   "object": 72
+  },
+  {
+   "subject": 67,
+   "relation": "next to",
+   "object": 76
+  },
+  {
+   "subject": 67,
+   "relation": "next to",
+   "object": 77
+  },
+  {
+   "subject": 68,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 72,
+   "relation": "next to",
+   "object": 76
+  },
+  {
+   "subject": 72,
+   "relation": "next to",
+   "object": 77
+  },
+  {
+   "subject": 72,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 72,
+   "relation": "next to",
+   "object": 100
+  },
+  {
+   "subject": 75,
+   "relation": "next to",
+   "object": 107
+  },
+  {
+   "subject": 76,
+   "relation": "next to",
+   "object": 80
+  },
+  {
+   "subject": 76,
+   "relation": "next to",
+   "object": 104
+  },
+  {
+   "subject": 77,
+   "relation": "next to",
+   "object": 100
+  },
+  {
+   "subject": 88,
+   "relation": "next to",
+   "object": 89
+  },
+  {
+   "subject": 91,
+   "relation": "next to",
+   "object": 92
+  },
+  {
+   "subject": 91,
+   "relation": "next to",
+   "object": 104
+  },
+  {
+   "subject": 92,
+   "relation": "next to",
+   "object": 94
+  },
+  {
+   "subject": 92,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 92,
+   "relation": "next to",
+   "object": 104
+  },
+  {
+   "subject": 94,
+   "relation": "next to",
+   "object": 98
+  },
+  {
+   "subject": 94,
+   "relation": "next to",
+   "object": 104
+  },
+  {
+   "subject": 9,
+   "relation": "blocks",
+   "object": 51
+  },
+  {
+   "subject": 10,
+   "relation": "blocks",
+   "object": 51
+  },
+  {
+   "subject": 25,
+   "relation": "blocks",
+   "object": 55
+  }
+ ],
+ "trapped": [
+  15,
+  88,
+  89
+ ],
+ "fixed_classes": [
+  "base-cabinet",
+  "bed",
+  "cabinet",
+  "countertop",
+  "pillar",
+  "refrigerator",
+  "shelf",
+  "sink",
+  "sofa",
+  "stair",
+  "tv-stand",
+  "wall-cabinet"
+ ],
+ "made_by": "Assessment 3 model answer"
+}

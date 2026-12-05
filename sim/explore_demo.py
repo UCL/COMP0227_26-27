@@ -54,6 +54,8 @@ def main() -> None:
     ap.add_argument("--frames", type=int, default=600)
     ap.add_argument("--dt", type=float, default=1 / 25, help="simulated seconds per frame")
     ap.add_argument("--height", type=float, default=1.2, help="camera height above the floor, m")
+    ap.add_argument("--radius", type=float, default=0.35,
+                    help="the robot's size: how close (m) it may come to anything (default 0.35)")
     ap.add_argument("--stop-at", type=float, default=1.5,
                     help="the example controller turns away when something is closer than this, m")
     ap.add_argument("--start-margin", type=float, default=0.0,
@@ -97,6 +99,7 @@ def main() -> None:
     exporter = export.from_arguments(args, renderer)
 
     robot = Robot.from_camera_pose(np.loadtxt(args.start).reshape(-1, 4, 4)[0])
+    robot.clearance = args.radius
     blocked = None
     if args.no_floor_map:
         floor = float(np.percentile(read_ply(str(Path(args.scene) / "mesh.ply"))[0][:, 2], 1))

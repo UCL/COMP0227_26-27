@@ -17,6 +17,19 @@ pixi run build          # always, on every platform (native Windows too, since c
 installed before (models, data) is lost. **Do not skip it:** without it the C++ modules of your old
 version keep running with the new code (since comp0227-2026-lab02 pySLAM warns about it).
 
+## Assessment 3 (5 December 2026): pySLAM unchanged
+
+**Updating**
+- `git pull`. Nothing else: `pyslam` and `replica` stay where they were, and `pixi run build` has
+  nothing new to do.
+
+**What changed**
+- `Assessments/Assessment_03/`: the sheet and `queryable_map.py`, the file you write your functions in.
+- `sim/`: the Assessment 3 tools (`inventory.py`, `score_inventory.py`, `scene_graph.py`, `check_lift.py`,
+  `make_route.py`, `make_floor_plan.py`); `explore_demo.py` and `preview_route.py` take the robot's size
+  (`--radius`). See `sim/README.md`.
+- `configs/`: the Assessment 3 routes and start pose, and the true graphs of room_0 and office_3.
+
 ## Renderer fix for WSL2 (1 December 2026): pySLAM unchanged
 
 **Updating**
